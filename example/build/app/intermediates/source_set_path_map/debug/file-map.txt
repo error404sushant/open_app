@@ -1,0 +1,34 @@
+com.example.flutter_self_launch_example.app-room-runtime-2.5.0-0 /Users/sushantkumar/.gradle/caches/transforms-3/0e2ddb4403ee495588e447ba11f33130/transformed/room-runtime-2.5.0/res
+com.example.flutter_self_launch_example.app-core-1.13.1-1 /Users/sushantkumar/.gradle/caches/transforms-3/0fce322f69689a69c396f3c9f4f56bc8/transformed/core-1.13.1/res
+com.example.flutter_self_launch_example.app-sqlite-2.3.0-2 /Users/sushantkumar/.gradle/caches/transforms-3/273f4ecf952b2d64ed953e268e448713/transformed/sqlite-2.3.0/res
+com.example.flutter_self_launch_example.app-work-runtime-2.8.1-3 /Users/sushantkumar/.gradle/caches/transforms-3/2ea6b927eecc4108a403d16d0ddeb2f8/transformed/work-runtime-2.8.1/res
+com.example.flutter_self_launch_example.app-jetified-annotation-experimental-1.4.0-4 /Users/sushantkumar/.gradle/caches/transforms-3/366469313fed5d6e83445c167d18ff9d/transformed/jetified-annotation-experimental-1.4.0/res
+com.example.flutter_self_launch_example.app-jetified-lifecycle-process-2.7.0-5 /Users/sushantkumar/.gradle/caches/transforms-3/372b49ecd4a7ef679e3ea1f0d413deae/transformed/jetified-lifecycle-process-2.7.0/res
+com.example.flutter_self_launch_example.app-jetified-tracing-1.2.0-6 /Users/sushantkumar/.gradle/caches/transforms-3/400fd8480d89f38a7ccc93b96d8f3935/transformed/jetified-tracing-1.2.0/res
+com.example.flutter_self_launch_example.app-jetified-window-java-1.2.0-7 /Users/sushantkumar/.gradle/caches/transforms-3/4def113b1164b2cdf24a4f9d785f940e/transformed/jetified-window-java-1.2.0/res
+com.example.flutter_self_launch_example.app-lifecycle-livedata-2.7.0-8 /Users/sushantkumar/.gradle/caches/transforms-3/63f75ed835f969c655501653ceaabaad/transformed/lifecycle-livedata-2.7.0/res
+com.example.flutter_self_launch_example.app-lifecycle-runtime-2.7.0-9 /Users/sushantkumar/.gradle/caches/transforms-3/684e8d0d20425837c0c96d5901ed9d90/transformed/lifecycle-runtime-2.7.0/res
+com.example.flutter_self_launch_example.app-jetified-savedstate-1.2.1-10 /Users/sushantkumar/.gradle/caches/transforms-3/747a7ec9e062144c01bfa0086408c28a/transformed/jetified-savedstate-1.2.1/res
+com.example.flutter_self_launch_example.app-jetified-lifecycle-livedata-core-ktx-2.7.0-11 /Users/sushantkumar/.gradle/caches/transforms-3/84a7f4a89e2e1d5ce0fbcb7924b7e124/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.example.flutter_self_launch_example.app-jetified-profileinstaller-1.3.1-12 /Users/sushantkumar/.gradle/caches/transforms-3/8e7814a9ab940693340f84bfc5e256ec/transformed/jetified-profileinstaller-1.3.1/res
+com.example.flutter_self_launch_example.app-core-runtime-2.2.0-13 /Users/sushantkumar/.gradle/caches/transforms-3/98bd0ef42f221377f5ed9e17050c1a79/transformed/core-runtime-2.2.0/res
+com.example.flutter_self_launch_example.app-jetified-window-1.2.0-14 /Users/sushantkumar/.gradle/caches/transforms-3/a77492d3ce81439a81bd337948ce18b7/transformed/jetified-window-1.2.0/res
+com.example.flutter_self_launch_example.app-lifecycle-viewmodel-2.7.0-15 /Users/sushantkumar/.gradle/caches/transforms-3/a7b8acb65fa9a8830835250c91ac2a3e/transformed/lifecycle-viewmodel-2.7.0/res
+com.example.flutter_self_launch_example.app-jetified-lifecycle-service-2.7.0-16 /Users/sushantkumar/.gradle/caches/transforms-3/b7edf0ab3a60f2b31bab183b302ad017/transformed/jetified-lifecycle-service-2.7.0/res
+com.example.flutter_self_launch_example.app-jetified-core-ktx-1.13.1-17 /Users/sushantkumar/.gradle/caches/transforms-3/bbaad28bb2673b8fe1c610b9ffa5e126/transformed/jetified-core-ktx-1.13.1/res
+com.example.flutter_self_launch_example.app-work-runtime-ktx-2.8.1-18 /Users/sushantkumar/.gradle/caches/transforms-3/be684e98315c0520f4c4e69205176bba/transformed/work-runtime-ktx-2.8.1/res
+com.example.flutter_self_launch_example.app-jetified-startup-runtime-1.1.1-19 /Users/sushantkumar/.gradle/caches/transforms-3/c8f646f68fb773ddded7eb22aad412ce/transformed/jetified-startup-runtime-1.1.1/res
+com.example.flutter_self_launch_example.app-lifecycle-livedata-core-2.7.0-20 /Users/sushantkumar/.gradle/caches/transforms-3/db61fc041efb479f0b6e6189084b56d5/transformed/lifecycle-livedata-core-2.7.0/res
+com.example.flutter_self_launch_example.app-sqlite-framework-2.3.0-21 /Users/sushantkumar/.gradle/caches/transforms-3/e640e20b3ced1454c01a782f4aaee261/transformed/sqlite-framework-2.3.0/res
+com.example.flutter_self_launch_example.app-fragment-1.7.1-22 /Users/sushantkumar/.gradle/caches/transforms-3/eecb869143fb75352d64edded20058bf/transformed/fragment-1.7.1/res
+com.example.flutter_self_launch_example.app-jetified-core-1.0.0-23 /Users/sushantkumar/.gradle/caches/transforms-3/f3f03fefd64527fec418d234946ce4b8/transformed/jetified-core-1.0.0/res
+com.example.flutter_self_launch_example.app-jetified-activity-1.8.1-24 /Users/sushantkumar/.gradle/caches/transforms-3/f9bb71dfc4b7f17c7ea99847b0aee4c4/transformed/jetified-activity-1.8.1/res
+com.example.flutter_self_launch_example.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-25 /Users/sushantkumar/.gradle/caches/transforms-3/f9dd82b6cf2aa282012986d409264709/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.example.flutter_self_launch_example.app-debug-26 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/android/app/src/debug/res
+com.example.flutter_self_launch_example.app-main-27 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/android/app/src/main/res
+com.example.flutter_self_launch_example.app-pngs-28 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/build/app/generated/res/pngs/debug
+com.example.flutter_self_launch_example.app-resValues-29 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/build/app/generated/res/resValues/debug
+com.example.flutter_self_launch_example.app-packageDebugResources-30 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/build/app/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.flutter_self_launch_example.app-packageDebugResources-31 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/build/app/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.flutter_self_launch_example.app-merged_res-32 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/build/app/intermediates/merged_res/debug
+com.example.flutter_self_launch_example.app-packaged_res-33 /Users/sushantkumar/Desktop/Flutter Projects/open_app/example/build/flutter_self_launch/intermediates/packaged_res/debug

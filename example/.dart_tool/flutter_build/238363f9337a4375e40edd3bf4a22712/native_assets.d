@@ -1,0 +1,1 @@
+ /Users/sushantkumar/Desktop/Flutter\ Projects/open_app/example/.dart_tool/flutter_build/238363f9337a4375e40edd3bf4a22712/native_assets.yaml: 

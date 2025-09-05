@@ -1,0 +1,81 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:1:1-43:12
+INJECTED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:1:1-43:12
+	package
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:2:5-46
+		INJECTED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:5:22-76
+uses-permission#android.permission.USE_EXACT_ALARM
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:6:5-74
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:6:22-71
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:9:5-77
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:9:22-74
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:10:22-74
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:13:5-68
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:13:22-65
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:14:5-78
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:14:22-75
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:17:5-81
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:17:22-78
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:20:5-95
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:20:22-92
+application
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:22:5-42:19
+receiver#com.example.flutter_self_launch.SelfLaunchReceiver
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:24:9-34:20
+	android:enabled
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:25:13-47
+intent-filter#action:name:com.example.flutter_self_launch.SELF_LAUNCH
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:28:13-30:29
+action#com.example.flutter_self_launch.SELF_LAUNCH
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:29:17-86
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:29:25-83
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:31:13-33:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:32:17-79
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:32:25-76
+service#com.example.flutter_self_launch.SelfLaunchService
+ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:37:9-41:60
+	android:enabled
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:39:13-35
+	android:exported
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:40:13-37
+	android:foregroundServiceType
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:41:13-57
+	android:name
+		ADDED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:38:13-46
+uses-sdk
+INJECTED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml
+INJECTED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml

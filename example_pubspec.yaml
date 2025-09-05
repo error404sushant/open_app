@@ -1,0 +1,41 @@
+# Example pubspec.yaml for YOUR Flutter project
+# Copy this configuration to your own project's pubspec.yaml
+
+name: your_flutter_app  # Change this to your app name
+description: Your Flutter application description
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Add this dependency - adjust the path to where you have the flutter_self_launch package
+  flutter_self_launch:
+    path: ../open_app  # Path to the flutter_self_launch package directory
+    # Alternative: if you copied the package to your project
+    # path: ./packages/flutter_self_launch
+  
+  # Your other dependencies
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Your assets, fonts, etc.
+  # assets:
+  #   - images/
+
+# IMPORTANT NOTES:
+# 1. Replace 'your_flutter_app' with your actual app name
+# 2. Adjust the path in flutter_self_launch dependency to match your project structure
+# 3. Run 'flutter pub get' after adding the dependency
+# 4. Make sure to update your AndroidManifest.xml as shown in INTEGRATION_GUIDE.md

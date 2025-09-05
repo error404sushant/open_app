@@ -1,0 +1,80 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.flutter_self_launch" >
+4
+5    <uses-sdk android:minSdkVersion="21" />
+6
+7    <!-- Required permissions for scheduling exact alarms -->
+8    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+8-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:5:5-79
+8-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:5:22-76
+9    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+9-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:6:5-74
+9-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:6:22-71
+10
+11    <!-- Required for foreground service -->
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:9:5-77
+12-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:9:22-74
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:10:5-77
+13-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:10:22-74
+14
+15    <!-- Required for wake locks and system alerts -->
+16    <uses-permission android:name="android.permission.WAKE_LOCK" />
+16-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:13:5-68
+16-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:13:22-65
+17    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+17-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:14:5-78
+17-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:14:22-75
+18
+19    <!-- Required for receiving boot completed broadcasts -->
+20    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+20-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:17:5-81
+20-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:17:22-78
+21
+22    <!-- Request to ignore battery optimizations -->
+23    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+23-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:20:5-95
+23-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:20:22-92
+24
+25    <application>
+25-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:22:5-42:19
+26
+27        <!-- Broadcast receiver for handling scheduled launches -->
+28        <receiver
+28-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:24:9-34:20
+29            android:name="com.example.flutter_self_launch.SelfLaunchReceiver"
+29-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:25:13-47
+30            android:enabled="true"
+30-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:26:13-35
+31            android:exported="false" >
+31-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:27:13-37
+32            <intent-filter>
+32-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:28:13-30:29
+33                <action android:name="com.example.flutter_self_launch.SELF_LAUNCH" />
+33-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:29:17-86
+33-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:29:25-83
+34            </intent-filter>
+35            <intent-filter>
+35-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:31:13-33:29
+36                <action android:name="android.intent.action.BOOT_COMPLETED" />
+36-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:32:17-79
+36-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:32:25-76
+37            </intent-filter>
+38        </receiver>
+39
+40        <!-- Foreground service for reliable launch execution -->
+41        <service
+41-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:37:9-41:60
+42            android:name="com.example.flutter_self_launch.SelfLaunchService"
+42-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:38:13-46
+43            android:enabled="true"
+43-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:39:13-35
+44            android:exported="false"
+44-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:40:13-37
+45            android:foregroundServiceType="shortService" />
+45-->/Users/sushantkumar/Desktop/Flutter Projects/open_app/android/src/main/AndroidManifest.xml:41:13-57
+46    </application>
+47
+48</manifest>

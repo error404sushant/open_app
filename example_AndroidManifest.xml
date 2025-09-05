@@ -1,0 +1,95 @@
+<!-- Example AndroidManifest.xml for YOUR Flutter project -->
+<!-- Copy the required parts to your android/app/src/main/AndroidManifest.xml -->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- ADD THESE PERMISSIONS TO YOUR MANIFEST -->
+    <!-- Required for scheduling exact alarms (Android 12+) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    
+    <!-- Required for wake lock and background execution -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    
+    <!-- Required for notifications (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    
+    <!-- Optional: Internet permission if your app needs it -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="your_app_name"  <!-- Change this to your app name -->
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        
+        <!-- YOUR EXISTING MAIN ACTIVITY (keep as is) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            
+            <!-- Your existing intent filters -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        
+        <!-- ADD THESE SERVICE AND RECEIVER DECLARATIONS -->
+        <!-- Self Launch Service - handles the actual app launching -->
+        <service
+            android:name="com.example.flutter_self_launch.SelfLaunchService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="shortService" />
+            
+        <!-- Self Launch Receiver - receives the alarm broadcast -->
+        <receiver
+            android:name="com.example.flutter_self_launch.SelfLaunchReceiver"
+            android:enabled="true"
+            android:exported="false" />
+            
+        <!-- Don't forget to add Flutter's generated plugin registrant -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+</manifest>
+
+<!-- 
+IMPORTANT NOTES:
+
+1. REPLACE 'your_app_name' with your actual app name
+
+2. KEEP your existing MainActivity configuration - just add the service and receiver
+
+3. The service and receiver MUST use the exact package name:
+   - com.example.flutter_self_launch.SelfLaunchService
+   - com.example.flutter_self_launch.SelfLaunchReceiver
+
+4. Make sure your android/app/build.gradle has:
+   - compileSdkVersion 34 (or higher)
+   - minSdkVersion 21 (or higher)
+   - targetSdkVersion 34 (or higher)
+
+5. For Android 12+ devices, users will need to manually grant the "Alarms & reminders" permission
+   in Settings > Apps > Your App > Special app access > Alarms & reminders
+
+6. Test on physical devices for best results - emulators may have limitations
+
+7. If you encounter build errors, run:
+   flutter clean
+   flutter pub get
+   flutter build apk
+
+8. For release builds, make sure to test the self-launch functionality thoroughly
+-->
